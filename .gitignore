@@ -1,0 +1,17 @@
+node_modules/
+dist/
+build/
+coverage/
+*.log
+.DS_Store
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# personal Claude Code settings (shared ones live in .claude/settings.json)
+.claude/settings.local.json
+
+# private dev journal (auto-generated on each commit)
+.dev-journal/
